@@ -20,7 +20,7 @@ const AnnouncementBar = () => {
                 animation: 'marquee 20s linear infinite',
                 paddingLeft: '100%'
             }}>
-                🚀 Fast Island-wide Delivery Available! &nbsp;&bull;&nbsp; 📞 Call / WhatsApp: +94 77 312 2555 &nbsp;&bull;&nbsp; ✨ New Binding Machines in Stock! &nbsp;&bull;&nbsp; 💳 Cash on Delivery Accepted
+                🚀 Fast Island-wide Delivery Available! &nbsp;&bull;&nbsp; 📞 Call / WhatsApp: +94 77 312 2555 &nbsp;&bull;&nbsp; ✨ New Binding Machines in Stock!
             </div>
             <style>{`
                 @keyframes marquee {
