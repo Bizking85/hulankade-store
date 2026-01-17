@@ -13,13 +13,8 @@ const Navbar = () => {
         <nav className="glass" style={{ position: 'fixed', top: '34px', left: 0, right: 0, zIndex: 1000, height: '80px', display: 'flex', alignItems: 'center' }}>
             <div className="container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
 
-                {/* Mobile Menu Button - Left side or consistent */}
-                <button className="btn-icon mobile-menu-btn" onClick={() => setIsOpen(!isOpen)}>
-                    {isOpen ? <FiX size={24} /> : <FiMenu size={24} />}
-                </button>
-
                 {/* Logo */}
-                <Link to="/" style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>
+                <Link to="/" style={{ fontSize: '1.5rem', fontWeight: 'bold', zIndex: 1001 }}>
                     Hulankade<span style={{ color: 'var(--primary)' }}>.</span>
                 </Link>
 
@@ -30,7 +25,7 @@ const Navbar = () => {
                     <Link to="/contact">Contact</Link>
                 </div>
 
-                {/* Actions */}
+                {/* Actions & Mobile Menu Toggle */}
                 <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
                     <button className="btn-icon">
                         <FiSearch size={20} />
@@ -50,6 +45,11 @@ const Navbar = () => {
                     <a href="https://wa.me/94773122555" target="_blank" rel="noopener noreferrer" className="btn-icon" style={{ color: '#25D366' }}>
                         <FaWhatsapp size={22} />
                     </a>
+
+                    {/* Mobile Menu Button */}
+                    <button className="btn-icon mobile-menu-btn" onClick={() => setIsOpen(!isOpen)} style={{ marginLeft: '0.5rem' }}>
+                        {isOpen ? <FiX size={24} /> : <FiMenu size={24} />}
+                    </button>
                 </div>
             </div>
 

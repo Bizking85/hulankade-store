@@ -27,7 +27,7 @@ const Home = () => {
         }));
 
     return (
-        <div style={{ paddingTop: '80px' }}>
+        <div style={{ paddingTop: '120px' }}>
             {/* Hero Section */}
             <section style={{
                 position: 'relative',

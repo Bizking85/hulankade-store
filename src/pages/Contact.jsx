@@ -3,7 +3,7 @@ import { FaWhatsapp, FaPhone, FaMapMarkerAlt, FaEnvelope } from 'react-icons/fa'
 
 const Contact = () => {
     return (
-        <div className="container" style={{ paddingTop: '100px', paddingBottom: '4rem' }}>
+        <div className="container" style={{ paddingTop: '140px', paddingBottom: '4rem' }}>
             <h1 style={{ textAlign: 'center', marginBottom: '1rem', fontSize: '2.5rem' }}>Get in Touch</h1>
             <p style={{ textAlign: 'center', color: 'var(--text-muted)', marginBottom: '4rem', maxWidth: '600px', margin: '0 auto 4rem auto' }}>
                 Have questions about our products or need a custom bulk order? We are here to help. Reach out to us via WhatsApp for the fastest response.

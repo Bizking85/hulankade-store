@@ -57,7 +57,7 @@ Please confirm availability.`;
     };
 
     return (
-        <div className="container" style={{ paddingTop: '100px', paddingBottom: '4rem' }}>
+        <div className="container" style={{ paddingTop: '140px', paddingBottom: '4rem' }}>
 
             <button
                 onClick={() => navigate(-1)}

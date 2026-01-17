@@ -51,7 +51,7 @@ const Shop = () => {
     };
 
     return (
-        <div className="container" style={{ paddingTop: '100px', paddingBottom: '4rem' }}>
+        <div className="container" style={{ paddingTop: '140px', paddingBottom: '4rem' }}>
             <h1 style={{ marginBottom: '2rem', textAlign: 'center' }}>Our Products</h1>
 
             {/* Search Bar */}

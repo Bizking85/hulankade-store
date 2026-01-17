@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
+import AnnouncementBar from './components/AnnouncementBar';
 import Footer from './components/Footer';
 import { CartProvider } from './context/CartContext';
 
@@ -18,6 +19,7 @@ function App() {
     <CartProvider>
       <Router>
         <div className="app">
+          <AnnouncementBar />
           <Navbar />
           <ScrollToTop />
           <main>
